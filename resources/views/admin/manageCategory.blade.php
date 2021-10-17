@@ -4,7 +4,7 @@
 @else
     @section('title') Add Category @endsection
 @endif
-
+@section('active_category') active @endsection
 @section('content')
 <div class="app-title">
     <div>
@@ -20,7 +20,7 @@
 <a href="{{url('admin/category/list')}}" class="btn btn-info mb-3">List Category</a>
 <div class="row">
     <div class="col-md-12">
-        <form method="POST" action="{{route('admin.manageCategory.post')}}">
+        <form method="POST" action="{{url('admin/category/post')}}">
             <div class="tile">
                 <div class="tile-body">
                         @csrf
