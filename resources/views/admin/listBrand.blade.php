@@ -48,10 +48,10 @@
                                                 >#</th>
                                             <th class="sorting" tabindex="0" aria-controls="sampleTable" rowspan="1"
                                                 colspan="1" aria-label="Position: activate to sort column ascending"
-                                                >Brand Name</th>
+                                                >Name</th>
                                             <th class="sorting" tabindex="0" aria-controls="sampleTable" rowspan="1"
                                                 colspan="1" aria-label="Position: activate to sort column ascending"
-                                                >Brand Logo</th>
+                                                >Logo</th>
                                             <th class="sorting" tabindex="0" aria-controls="sampleTable" rowspan="1"
                                                 colspan="1" aria-label="Start date: activate to sort column ascending"
                                                >Action</th>
@@ -72,7 +72,7 @@
                                                 }
                                             </style>
                                             
-                                            <td><img src="{{asset('storage/media/brand/'.$list->brand_logo)}}" id="brand-box" alt="{{$list->brand_name}}"/></td>
+                                            <td><img src="{{asset('storage/brand/'.$list->brand_logo)}}" id="brand-box" alt="{{$list->brand_name}}"/></td>
                                             <td>
                                                 @if($list->brand_status==0)
                                                 <a  href="{{url('admin/brand/show')}}/{{$list->id}}" class="text-decoration-none btn btn-warning"
